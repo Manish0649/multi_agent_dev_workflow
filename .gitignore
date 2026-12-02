@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env
+*.py[cod]
+*.db
+generated_projects/*
+!generated_projects/.gitkeep
+node_modules/
+dist/
+
+*.db-wal
+*.db-shm
+.test-data/
